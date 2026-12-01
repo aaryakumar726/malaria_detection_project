@@ -101,14 +101,6 @@ tests/                 Inference smoke test
 - Detection page screenshot: [add after testing]
 - Model performance page screenshot: [add after testing]
 
-## Team
-
-| Member | Responsibility |
-|---|---|
-| Member 1 — [Name / Roll no.] | AI/ML and training |
-| Member 2 — [Name / Roll no.] | Website, Grad-CAM integration and deployment |
-| Member 3 — [Name / Roll no.] | Research, documentation and presentation |
-
 ## Limitations and responsible use
 
 This is a cell-level educational model. It has not been externally or clinically validated, does not determine patient infection status, does not reliably reject non-cell inputs, and produces uncalibrated scores. Grad-CAM is an attribution aid and does not establish parasite localization. Do not upload identifiable patient data or use this project to make treatment decisions. Further work includes official patient-level splits, multi-site data, calibration, expert review, robustness testing and longer controlled experiments.
